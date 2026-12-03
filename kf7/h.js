@@ -1,7 +1,7 @@
 (async()=>{
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-const RAW='https://raw.githubusercontent.com/jay-yangPY/threejs-music-video/xhs-tmp/kf6/';
-window.__N=await (await fetch(RAW+'n6.json',{cache:'no-store'})).json();
+const RAW='https://raw.githubusercontent.com/jay-yangPY/threejs-music-video/xhs-tmp/kf7/';
+window.__N=await (await fetch(RAW+'n7.json',{cache:'no-store'})).json();
 const leaf=t=>[...document.querySelectorAll('*')].find(e=>e.children.length==0&&(e.textContent||'').trim()===t);
 window.__leaf=leaf;
 window.__up=async(k)=>{const r=await fetch(RAW+k+'.mp4',{cache:'no-store'}); if(!r.ok) return 'HTTP '+r.status; const b=await r.blob(); const f=new File([b],'宣传片_'+k+'.mp4',{type:'video/mp4'}); const dt=new DataTransfer(); dt.items.add(f); const inp=document.querySelector('input.upload-input'); inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true})); return 'ok '+b.size;};
